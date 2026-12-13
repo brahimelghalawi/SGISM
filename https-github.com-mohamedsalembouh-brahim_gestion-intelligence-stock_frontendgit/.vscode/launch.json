@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Inventiq (debug)",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "connect-backend"
+    },
+    {
+      "name": "Inventiq (profile)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "preLaunchTask": "connect-backend"
+    },
+    {
+      "name": "Inventiq (release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "preLaunchTask": "connect-backend"
+    }
+  ]
+}
